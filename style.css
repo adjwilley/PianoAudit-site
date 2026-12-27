@@ -117,3 +117,8 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space
 .prose p, .prose li { color: #d8d3c6; font-size: 15.5px; }
 .prose ul { padding-left: 22px; margin: 10px 0; }
 .prose b { color: var(--ink); }
+
+/* Article pages: space between consecutive paragraphs, muted byline */
+.article p { margin: 0 0 12px; }
+.article .byline { color: var(--muted); font-size: 13.5px; margin-bottom: 20px; }
+.article .badge-row { margin: 16px 0 8px; }
