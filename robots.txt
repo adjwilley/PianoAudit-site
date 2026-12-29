@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pianoaudit.com/sitemap.xml
